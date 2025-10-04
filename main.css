@@ -30,11 +30,15 @@
          url('/fonts/Roboto/Medium/Roboto-Medium.otf') format("opentype");   /* OTF\TTF */
 }
 
+/* reset */
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
+/* Normalize */
 
 html{
     font-size: var(--font-size);
@@ -83,20 +87,83 @@ button{
     cursor: pointer;
 }
 
-.container {
-    width: 1120px;
-    margin-inline: auto;
+/* Media Queries */
+
+        @media screen and (max-width:1399px) {
+            .container {
+                max-width: 1040px;
+            }
+        }
+
+        @media  screen and(max-width:1199px) {
+            .container {
+                width: 100%;
+                max-width:960px;
+                
+            }
+        }
+
+        @media screen and (max-width:959px) {
+            .container {
+                width: 100%;
+                max-width:720px;
+                
+            }
+        }
+
+        @media screen and (max-width:767px) {
+            .container {
+                width: 100%;
+                max-width: 540px;
+                padding: 0 10px;
+            }
+            .description {
+                max-width: 220;
+            }
+        }
+
+        @media screen and (max-width:375px) {
+            .container {
+                width: 100%;
+                padding: 0 10px; 
+                
+            }
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .about-me {
+                background-color: #06005ed3;
+            }
+            :root{
+                --primary-color: #0b3e7c;
+                --grey-light: #4b4b4c;
+                --grey-dark: #ffffff;
+                --white: #e4e4e4;
+                --black: #ffffff;
+            } 
+        }
+            
+/* Body */
+
+.container {          
+    max-width: 1120px;
+    margin-inline: auto;      
+}
+
+.container img {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
 .description {
-  width: 540px;
-  color: var(--grey-dark);
+    width: 540px;
+    color: var(--grey-dark);
 }
 
 .text-center {
-  text-align: center;
+    text-align: center;
 }
-
 
 .header{
     padding: 79px 0 141px 0;
