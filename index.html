@@ -10,6 +10,12 @@
     <header class="header">
       <div class="container">
         <nav class="navigation">
+          <input type="checkbox" id="hamburger-menu" />
+          <label class="navigation__hamburger" for="hamburger-menu"
+            ><span class="navigation__hamburger-line"></span
+            ><span class="navigation__hamburger-line"></span
+            ><span class="navigation__hamburger-line"></span
+          ></label>
           <ul class="navigation__list">
             <li class="navigation__item navigation__item--active">
               <a href="#" class="navigation__link">Home</a>
@@ -28,13 +34,15 @@
             </li>
           </ul>
         </nav>
-        <h1 class="header__title">Design and Layout</h1>
-        <p class="header__description description">
-          Lorem Ipsum is a placeholder text commonly used in printing and web
-          design. Lorem Ipsum has been the standard dummy text for Latin scripts
-          since the 16th century.
-        </p>
-        <button class="header__btn">Write To Me</button>
+        <div class="hero-content">
+          <h1 class="header__title">Design and Layout</h1>
+          <p class="header__description description">
+            Lorem Ipsum is a placeholder text commonly used in printing and web
+            design. Lorem Ipsum has been the standard dummy text for Latin
+            scripts since the 16th century.
+          </p>
+          <button class="header__btn">Write To Me</button>
+        </div>
       </div>
     </header>
 
