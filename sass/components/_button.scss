@@ -1,0 +1,14 @@
+@use "../base/variables" as *;
+
+.btn {
+    display: block;
+    width: 225px;
+    height: 65px;
+    
+    background-color: $primaryColor;
+    color: $white;
+
+    text-transform: uppercase;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}

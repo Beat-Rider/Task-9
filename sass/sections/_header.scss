@@ -1,0 +1,60 @@
+
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+@use "../components";
+
+.header {
+  padding: 79px 0 141px 0;
+  background-color: $greyLight;
+  &__title {
+    margin-top: 146px;
+    margin-bottom: 30px;
+    color: $black;
+  }
+
+  &__btn {
+    margin-top: 60px;
+  }
+}
+
+.navigation {
+  text-transform: uppercase;
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  &__item--active &__link {
+    color: $primaryColor;
+  }
+
+  &__item {
+    &:first-child {
+      padding-right: 25px;
+    }
+  }
+
+  &__item ~ &__item {
+    padding: 0 25px;
+  }
+
+  &__item:hover {
+    transition: all 0.2s ease-in-out;
+    transform: scale(1.2);
+  }
+
+  &__item:hover &__link {
+    color: $primaryColor;
+  }
+
+  &__link {
+    letter-spacing: 2px;
+    color: $black;
+    transition: all 0.15s ease-in-out;
+  }
+
+#hamburger-menu {
+  display: none;
+  }
+}

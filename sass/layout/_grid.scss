@@ -1,0 +1,12 @@
+@use "../base/mixins" as *;
+
+.container {
+  max-width: 1120px;
+  margin-inline: auto;
+}
+
+.container img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

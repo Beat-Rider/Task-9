@@ -1,0 +1,41 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.video {
+  background-color: var(--grey-light);
+  max-height: 1004px;
+
+&__text {
+  padding: 112px 0 33px 0;
+}
+&__title {
+  margin-bottom: 50px;
+  color: var(--black);
+}
+&__description {
+  margin-inline: auto;
+}
+
+&__block {
+  display: inline-block;
+  position: relative;
+  margin-bottom: 112px;
+}
+
+&__place {
+  display: block;
+  width: 1110px;
+  height: auto;
+}
+
+&__button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+&__button:hover {
+  background-color: var(--primary-color);
+  border-radius: 50%;
+}}
