@@ -5,6 +5,7 @@ const browserSync = require('browser-sync').create();
 // Шляхи
 const paths = {
   scss: './sass/main.scss',
+  allScss: './sass/**/*.scss',
   css: './css',
   html: './*.html'
 };
@@ -25,7 +26,7 @@ function serve() {
     }
   });
 
-  gulp.watch(paths.scss, compileSass);
+  gulp.watch([paths.allScss], compileSass);
   gulp.watch(paths.html).on('change', browserSync.reload);
 }
 
